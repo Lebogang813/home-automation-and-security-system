@@ -1,10 +1,10 @@
-# Home Automation and Security System
+Home Automation and Security System
 
-This project is a real time home automation and security system designed to monitor and control environmental conditions such as temperature, humidity, motion, and light using an ESP32 microcontroller and various sensors. The system displays data on a secure, user-friendly web interface and stores information in a MySQL database for real-time monitoring and future analysis.
+This final-year IoT project demonstrates a real-time home automation and security system designed to monitor environmental conditions such as temperature, humidity, motion, and light using an ESP32 microcontroller and multiple sensors. The system transmits sensor data over Wi-Fi to a Flask-based web application, where it is securely stored in a MySQL database and displayed through an interactive dashboard for real-time monitoring and analysis.
 
 ---
 
-##  Technologies Used
+Technologies Used
 
 - ESP32 WeMos D1 R32
 - Sensors: DS18B20 (Temperature), LDR (Light), PIR (Motion), MH-series (Humidity)
@@ -36,7 +36,7 @@ This project is a real time home automation and security system designed to moni
 
 ---
 
-## 📸 Example Screens (optional if you have screenshots)
+
 
 - `Login.html`: Basic login for user access  
 - `Sensors.html`: Real-time sensor display  
@@ -45,7 +45,7 @@ This project is a real time home automation and security system designed to moni
 
 ---
 
-##  Limitations
+Limitations
 
 - No mobile app or cloud storage  
 - Basic motion detection (no video feed or alerts)  
@@ -53,8 +53,7 @@ This project is a real time home automation and security system designed to moni
 - Sensors are affordable but not industrial-grade
 
 ---
-
-##  Future Improvements
+Future Improvements
 
 - Add SMS or email alerts for motion
 - Upgrade sensors for better accuracy
@@ -63,13 +62,13 @@ This project is a real time home automation and security system designed to moni
 
 ---
 
-##  What I Learned
+What I Learned
 
-> This project helped me gain practical experience in embedded systems, IoT communication, backend integration, and web development. It also improved my troubleshooting and planning skills through real-world testing.
+This project helped me gain practical experience in embedded systems, IoT communication, backend integration, and web development. It also improved my troubleshooting and planning skills through real-world testing.
 
 ---
 
-##  How to Run
+How to Run
 
 1. Upload Arduino code to ESP32  
 2. Set up MySQL database and tables (see `db_schema.sql` if included)  
