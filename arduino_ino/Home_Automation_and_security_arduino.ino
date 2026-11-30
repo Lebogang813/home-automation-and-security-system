@@ -10,9 +10,9 @@ OneWire oneWire(ONE_WIRE_BUS);
 DallasTemperature sensors(&oneWire);
 
 // WiFi Credentials
-const char* ssid = "Bernet S21 FE";
-const char* password = "123345678";
-const char* serverUrl = "http://192.168.0.153:5000/update"; // Replace with actual server IP
+const char* ssid = "Your WIFI password ";
+const char* password = "";
+const char* serverUrl = "http://192.168.x.x:5000/update"; // Replace with actual server IP
 
 WiFiClient client;
 HTTPClient http;
