@@ -12,7 +12,7 @@ import base64
 
 
 app=Flask(__name__)
-app.secret_key = 'bernet123@'
+app.secret_key = ''
 
 #database connection
 
@@ -91,7 +91,7 @@ def login():
                 session['user_name'] = user['first_name']  # Optional: to show welcome on sensor pages
 
                 # Redirect based on email
-                if email == "221659595@edu.vut.ac.za":
+                if email == "":
 
                     cursor.execute("SELECT timestamp, DS18B20_Temperature FROM sensors ORDER BY timestamp DESC LIMIT 10")
                     data = cursor.fetchall()
@@ -173,7 +173,7 @@ def login():
 
                 
 
-                elif email == "221551220@edu.vut.ac.za":
+                elif email == "":
 
                     message = "Curtain system status based on current light level."
 
@@ -229,7 +229,7 @@ def login():
 
                     
                 
-                elif email == "224071777@edu.vut.ac.za":
+                elif email == "":
 
                     cursor.execute("SELECT timestamp, InfraRed FROM sensors ORDER BY timestamp DESC LIMIT 10")
                     data = cursor.fetchall()
@@ -276,7 +276,7 @@ def login():
                     
                 
 
-                elif email == "25@edu.vut.ac.za":
+                elif email == "":
 
                     cursor.execute("SELECT timestamp, Humidity FROM sensors ORDER BY timestamp DESC LIMIT 10")
                     data = cursor.fetchall()
