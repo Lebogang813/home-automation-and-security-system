@@ -75,4 +75,4 @@ This project helped me gain practical experience in embedded systems, IoT commun
 2. Set up the MySQL database and tables (see `db_schema.sql` if included)
 3. Run `backend/app.py` (Flask) on your local server
 4. Access the dashboard through your browser
-Project Type: Final Year Practical Project (EIENP3A) – Vaal University of Technology  
+ 
